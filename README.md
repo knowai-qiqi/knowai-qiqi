@@ -14,17 +14,9 @@
 
 ### 代表项目
 
-**[KnowAI](https://knowai.site/#/ai-knowledge) · AI 交互学习站**　[源码](https://github.com/19870034424/knowai)
+**[KnowAI](https://knowai.site/#/ai-knowledge) · AI 交互学习站**　[源码](https://github.com/knowai-qiqi/knowai)
 
 我把 74 个 AI 概念编排成 9 条学习路线。你可以从 [Token](https://knowai.site/#/ai-knowledge/token) 开始，了解一句话如何拆成词元，再跟着 [Agent Loop](https://knowai.site/#/ai-knowledge/agent-loop) 看模型怎样调用工具、读取结果并决定下一步。
-
-**[DocMind · 智学伴](https://github.com/19870034424/DocMind) · 可溯源的教材问答**
-
-为回答跨章节的问题，我用 MinerU 解析教材，保留标题层级和页码，再将向量检索与 BM25 召回的段落融合、重排。点击回答中的引用编号，就能回到教材中高亮的原文，核对结论的依据。
-
-**[微博热搜分析](https://github.com/19870034424/weibo-hotsearch-analysis) · 数据采集与可视化**
-
-一个话题是什么时候冲上热搜的？我用 Python 定时记录榜单，在 Vue 看板上展示排名变化、话题聚类和异常波动，并接入 Qwen，让读者可以直接向当前榜单提问。
 
 ### 开发工具与实践
 
