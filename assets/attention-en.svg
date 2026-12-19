@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 556 252" width="556" height="252" role="img"><title>Attention sketch · Coreference</title>
+<defs>
+    <linearGradient id="sky" x1="0" x2=".90" y1="0" y2="1"><stop stop-color="#08152c"/><stop offset="1" stop-color="#10244b"/></linearGradient>
+    <linearGradient id="light"><stop stop-color="#ff9d5a"/><stop offset=".52" stop-color="#f5c0a6"/><stop offset="1" stop-color="#86d4fd"/></linearGradient>
+    <pattern id="field" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="1.6" height="1.6" rx=".8" fill="#7190b5" opacity=".35"/></pattern>
+    <style>text{font-family: 'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif}
+    .signal{stroke-dasharray:11 89;animation:sweep 3.2s ease-in-out infinite}
+    @keyframes sweep{0%{stroke-dashoffset:11;opacity:0}13%{opacity:1}79%{opacity:1}95%,100%{stroke-dashoffset:-100;opacity:0}}
+    @media(prefers-reduced-motion:reduce){.signal{animation:none;opacity:0}}</style></defs>
+    <rect width="556" height="252" rx="18" fill="url(#sky)"/><rect width="556" height="252" rx="18" fill="url(#field)"/>
+    <g fill="#ff9d5a"><rect x="25" y="24" width="4" height="11" rx="2"/><rect x="33" y="18" width="4" height="23" rx="2"/><rect x="41" y="22" width="4" height="15" rx="2"/></g>
+<text x="60" y="36" text-anchor="start" font-weight="650" font-size="18" fill="#f3f7ff" letter-spacing="2.2">ATTENTION LAB</text>
+<text x="532" y="36" text-anchor="end" font-weight="500" font-size="17" fill="#aec3dc" letter-spacing="1.8">REFERENCE</text>
+<path d="M 511 164 C 511 65.608 119 65.608 119 164" fill="none" stroke="#719dda" stroke-opacity=".58" stroke-width="1.6"/>
+<path d="M 511 164 C 511 84.182 193 84.182 193 164" fill="none" stroke="#719dda" stroke-opacity=".58" stroke-width="1.6"/>
+<path d="M 511 164 C 511 105.015 276 105.015 276 164" fill="none" stroke="#719dda" stroke-opacity=".58" stroke-width="1.6"/>
+<path d="M 511 164 C 511 126.09899999999999 360 126.09899999999999 360 164" fill="none" stroke="#719dda" stroke-opacity=".58" stroke-width="1.6"/>
+<path d="M 511 164 C 511 145.175 436 145.175 436 164" fill="none" stroke="#719dda" stroke-opacity=".58" stroke-width="1.6"/>
+<path d="M511 165 C511 23 45 23 45 165" fill="none" stroke="url(#light)" stroke-width="4" stroke-linecap="round"/>
+<path d="M511 165 C511 23 45 23 45 165" fill="none" stroke="#fff7de" pathLength="100" stroke-width="5" stroke-linecap="round" class="signal"/>
+<path d="m37 155 8 11 8-11" fill="none" stroke="#ff9d5a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="511" cy="164" r="5" fill="#85d8ff"/>
+<rect x="14.0" y="178" rx="10" width="62" height="53" fill="#4c302b" stroke="#f7a058" stroke-width="1.8"/>
+<text x="45" y="214" text-anchor="middle" font-weight="600" font-size="26" fill="#ffc18b" >cat</text>
+<rect x="88.0" y="178" rx="10" width="62" height="53" fill="#162a49" stroke="#436182" stroke-width="1.8"/>
+<text x="119" y="214" text-anchor="middle" font-weight="600" font-size="26" fill="#dbe6fa" >sat</text>
+<rect x="162.0" y="178" rx="10" width="62" height="53" fill="#162a49" stroke="#436182" stroke-width="1.8"/>
+<text x="193" y="214" text-anchor="middle" font-weight="600" font-size="26" fill="#dbe6fa" >on</text>
+<rect x="245.0" y="178" rx="10" width="62" height="53" fill="#162a49" stroke="#436182" stroke-width="1.8"/>
+<text x="276" y="214" text-anchor="middle" font-weight="600" font-size="26" fill="#dbe6fa" >the</text>
+<rect x="329.0" y="178" rx="10" width="62" height="53" fill="#162a49" stroke="#436182" stroke-width="1.8"/>
+<text x="360" y="214" text-anchor="middle" font-weight="600" font-size="26" fill="#dbe6fa" >mat</text>
+<rect x="405.0" y="178" rx="10" width="62" height="53" fill="#162a49" stroke="#436182" stroke-width="1.8"/>
+<text x="436" y="214" text-anchor="middle" font-weight="600" font-size="26" fill="#dbe6fa" >…</text>
+<rect x="480.0" y="178" rx="10" width="62" height="53" fill="#153f64" stroke="#77cdff" stroke-width="1.8"/>
+<text x="511" y="214" text-anchor="middle" font-weight="600" font-size="26" fill="#afe7ff" >it</text></svg>
